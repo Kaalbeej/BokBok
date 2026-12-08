@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="bn" data-theme="sepia">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#6f5a3a" />
+    <meta name="description" content="BondhuGhor — বন্ধুদের নিজেদের আড্ডাঘর। অতিথিরা বিশ্বজনীন ফিড পড়তে পারবেন; সদস্যরা বন্ধুদের সঙ্গে কথা ও আয়োজন ভাগ করে নেবেন।" />
+    <link rel="canonical" href="https://bondhughor.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BondhuGhor" />
+    <meta property="og:title" content="BondhuGhor — বন্ধুদের নিজেদের আড্ডাঘর" />
+    <meta property="og:description" content="বন্ধুদের অনলাইন আড্ডাঘর—বিশ্বজনীন ফিড পড়ুন, সদস্য হয়ে কমিউনিটিতে যোগ দিন।" />
+    <meta property="og:url" content="https://bondhughor.vercel.app/" />
+    <meta property="og:image" content="https://bondhughor.vercel.app/icon.svg" />
+    <meta property="og:image:alt" content="BondhuGhor-এর ঘর-চিহ্ন" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="BondhuGhor — বন্ধুদের নিজেদের আড্ডাঘর" />
+    <meta name="twitter:description" content="বন্ধুদের অনলাইন আড্ডাঘর।" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('bondhughor_theme_v1');
+        if (savedTheme === 'sepia' || savedTheme === 'night') document.documentElement.dataset.theme = savedTheme;
+      } catch {}
+    </script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <title>BondhuGhor — বন্ধুঘর</title>
+  </head>
+  <body>
+    <svg class="icon-definitions" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7" /><path d="M5.5 9.5V21h13V9.5" /><path d="M9.5 21v-6h5v6" /></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m16 16 4 4" /></symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z" /></symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></symbol>
+      <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" /><path d="M10 21h4" /></symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3l5 3v-3h8a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z" /></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></symbol>
+      <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5" /><path d="M5.5 9A7 7 0 0 1 17 6l3 6M4 12l3 6a7 7 0 0 0 11.5-3" /></symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></symbol>
+      <symbol id="icon-comment" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3l5 3v-3h8a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z" /><path d="M7 10h10M7 14h7" /></symbol>
+    </svg>
+    <a class="skip-link" href="#mainContent">মূল কনটেন্টে যাও</a>
+    <div class="quiet-shell">
+      <header class="site-header topbar">
+        <a class="brand" href="#/feed" aria-label="বন্ধুঘর — মূল পাতা">
+          <span class="brand-mark" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-home"></use></svg></span>
+          <span class="brand-word"><span>BondhuGhor</span><span class="brand-note">বন্ধুদের নিজেদের আড্ডাঘর</span></span>
+        </a>
+        <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+          <button type="button" data-action="show-view" data-view="feed" class="active">আড্ডা</button>
+          <button type="button" data-action="show-view" data-view="chat">চ্যাট</button>
+          <button type="button" data-action="show-view" data-view="events">ইভেন্ট</button>
+        </nav>
+        <div class="top-actions">
+          <button id="searchToggle" class="icon-btn" type="button" aria-label="পোস্ট খুঁজুন" aria-expanded="false" title="পোস্ট খুঁজুন"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-search"></use></svg></button>
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="নাইট থিম চালু করুন" title="থিম বদলান"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-moon"></use></svg></button>
+          <button id="notificationButton" class="icon-btn" type="button" data-action="show-view" data-view="notifications" aria-label="নোটিফিকেশন" title="নোটিফিকেশন">
+            <svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg><span id="notificationCount" class="notification-count" hidden>0</span>
+          </button>
+          <button id="installButton" class="button install-button" type="button" hidden>অ্যাপ ইনস্টল</button>
+          <span id="headerIdentity" class="identity-pill" hidden></span>
+          <button id="headerAuth" class="button primary" type="button">লগইন / যোগ দাও</button>
+        </div>
+      </header>
+      <div class="header-rule" aria-hidden="true"></div>
+      <div id="searchRow" class="search-row" role="search" hidden>
+        <label class="sr-only" for="searchInput">পোস্ট খুঁজুন</label>
+        <input id="searchInput" type="search" placeholder="এই ফিডের পোস্ট খুঁজুন…" autocomplete="off" />
+        <button id="searchClear" class="button ghost" type="button">মুছো</button>
+      </div>
+
+      <main id="mainContent" class="page-wrap">
+        <section id="top" class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <p class="eyebrow">বন্ধুদের ব্যক্তিগত কমিউনিটি</p>
+            <h1 id="heroTitle">বন্ধুদের আড্ডা,<br /><em>নিজেদের ঘরে।</em></h1>
+            <p class="hero-description">বিশ্বজনীন ফিড সবাই পড়তে পারে। অ্যাকাউন্ট খুলে সীমিত প্রবেশাধিকার দিয়ে শুরু করো—অ্যাডমিন অনুমোদন করলে পুরো কমিউনিটিতে যোগ দাও।</p>
+            <div class="hero-actions">
+              <button id="heroJoin" class="button primary" type="button">কমিউনিটিতে যোগ দাও</button>
+              <a class="text-link" href="#/feed" data-action="show-view" data-view="feed">বিশ্বজনীন ফিড দেখো <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-orbit"><span class="art-house"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-home"></use></svg></span><span class="art-note art-note-one">💬 আড্ডা</span><span class="art-note art-note-two">🗓️ দেখা হবে!</span></div>
+          </div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+        </section>
+
+        <div class="workspace" id="global">
+          <aside class="sidebar panel" aria-label="কমিউনিটি নেভিগেশন">
+            <div id="profileMini" class="profile-mini"></div>
+            <p class="side-heading">কমিউনিটি</p>
+            <nav class="app-shortcuts" aria-label="কমিউনিটির অংশসমূহ">
+              <button class="app-shortcut active" type="button" data-action="show-view" data-view="feed"><span class="shortcut-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-home"></use></svg></span>আড্ডা</button>
+              <button class="app-shortcut" type="button" data-action="show-view" data-view="chat"><span class="shortcut-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-message"></use></svg></span>গ্রুপ ও ব্যক্তিগত চ্যাট</button>
+              <button class="app-shortcut" type="button" data-action="show-view" data-view="events"><span class="shortcut-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-calendar"></use></svg></span>ইভেন্ট</button>
+              <button class="app-shortcut" type="button" data-action="show-view" data-view="notifications"><span class="shortcut-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg></span>নোটিফিকেশন <span id="shortcutNotificationCount" class="app-shortcut-count" hidden>0</span></button>
+            </nav>
+            <p class="side-heading">ফিডসমূহ</p>
+            <nav id="feedNav" class="feed-nav" aria-label="ফিডসমূহ"><span class="quiet">ফিড লোড হচ্ছে…</span></nav>
+          </aside>
+
+          <section class="feed-column" aria-label="কমিউনিটির কনটেন্ট">
+            <section id="feedView" class="app-view">
+              <div class="feed-heading">
+                <div><p class="eyebrow tiny-eyebrow">কমিউনিটি ফিড</p><h2 id="feedTitle">বিশ্বজনীন</h2><p id="feedDescription" class="feed-description"></p></div>
+                <button id="refreshButton" class="button ghost small" type="button" aria-label="ফিড হালনাগাদ করুন"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-refresh"></use></svg><span class="refresh-label">হালনাগাদ</span></button>
+              </div>
+              <div id="accessNotice" class="notice" role="status" aria-live="polite"></div>
+              <form id="postForm" class="panel compose-card" hidden>
+                <div class="compose-row"><span id="composeAvatar" class="avatar">B</span><textarea id="postBody" maxlength="5000" rows="2" placeholder="বন্ধুদের সঙ্গে কী ভাগ করে নেবে?" aria-label="পোস্টের লেখা" required></textarea></div>
+                <div class="compose-footer"><span>সুন্দর আড্ডা, সবার জন্য সম্মান।</span><button class="button primary small" type="submit">পোস্ট করো</button></div>
+              </form>
+              <div id="postList" class="post-list" aria-live="polite"><div class="panel empty-state"><span class="empty-illustration"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-refresh"></use></svg></span><p>বিশ্বজনীন ফিড লোড হচ্ছে…</p></div></div>
+            </section>
+
+            <section id="chatView" class="app-view" aria-label="চ্যাট" hidden>
+              <div class="section-head"><div><p class="eyebrow tiny-eyebrow">কমিউনিটি চ্যাট</p><h2>চায়ের কাপে আড্ডা</h2></div><button id="refreshChatButton" class="button ghost small" type="button" aria-label="চ্যাট হালনাগাদ করুন"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-refresh"></use></svg> হালনাগাদ</button></div>
+              <div id="chatLock" class="panel chat-lock" hidden><div><span class="empty-illustration">🔒</span><h3>পূর্ণ সদস্যপদ লাগবে</h3><p>বিশ্বজনীন ফিড সবাই পড়তে পারে। গ্রুপ চ্যাট, ব্যক্তিগত চ্যাট ও ইভেন্ট ব্যবহার করতে অ্যাকাউন্ট খুলে পূর্ণ সদস্যপদের অনুরোধ পাঠাও।</p><button class="button primary" type="button" data-action="request-access">সদস্যপদের অনুরোধ পাঠান</button></div></div>
+              <div id="chatLayout" class="chat-layout">
+                <aside class="panel chat-rail" aria-label="চ্যাটের ঘরের তালিকা">
+                  <div class="chat-rail-head"><div><h3>চ্যাটের ঘর</h3><p>Group-এ যোগ দাও বা বন্ধুকে message করো</p></div></div>
+                  <div id="roomList" class="room-list"><div class="admin-empty">Chat room লোড হচ্ছে…</div></div>
+                  <details class="chat-create"><summary>নতুন group chat তৈরি</summary><form id="createRoomForm" class="admin-form"><input name="name" maxlength="80" placeholder="Group-এর নাম" required /><textarea name="description" maxlength="240" placeholder="ছোট পরিচিতি (optional)"></textarea><button class="button primary small" type="submit">Group তৈরি</button></form></details>
+                  <form id="directMessageForm" class="direct-picker"><label for="dmMemberSelect">একজন approved member-কে message করো</label><select id="dmMemberSelect" name="user_id" required><option value="">Member list লোড হচ্ছে…</option></select><button class="button soft small" type="submit">Private chat খোলো</button></form>
+                </aside>
+                <section class="panel chat-window" aria-label="নির্বাচিত চ্যাট">
+                  <div id="chatRoomHeader" class="chat-window-head"><div><h3>একটি chat বেছে নাও</h3><p>তোমার community-র সঙ্গে কথা বলো</p></div></div>
+                  <div id="messageList" class="message-list" aria-live="polite"><div class="empty-state"><span class="empty-illustration">💬</span><p>কোনো room বেছে নিলে এখানে message দেখাবে।</p></div></div>
+                  <form id="messageForm" class="message-form" hidden><label class="sr-only" for="messageBody">Message লেখো</label><textarea id="messageBody" maxlength="4000" rows="2" placeholder="বন্ধুদের কিছু বলো…" required></textarea><button class="button primary small" type="submit">পাঠাও</button></form>
+                </section>
+              </div>
+            </section>
+
+            <section id="eventsView" class="app-view" aria-label="কমিউনিটি ইভেন্ট" hidden>
+              <div class="section-head"><div><p class="eyebrow tiny-eyebrow">একসাথে দেখা করি</p><h2>সামনে কী আছে</h2></div><button id="refreshEventsButton" class="button ghost small" type="button" aria-label="ইভেন্ট হালনাগাদ করুন"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-refresh"></use></svg> হালনাগাদ</button></div>
+              <div id="eventsLock" class="panel chat-lock" hidden><div><span class="empty-illustration">🔒</span><h3>পূর্ণ সদস্যপদ লাগবে</h3><p>অ্যাডমিন অনুমোদন করলে কমিউনিটির ইভেন্ট দেখতে, উপস্থিতি জানাতে এবং নতুন ইভেন্ট তৈরি করতে পারবে।</p><button class="button primary" type="button" data-action="request-access">সদস্যপদের অনুরোধ পাঠান</button></div></div>
+              <form id="eventForm" class="panel event-form" hidden>
+                <div class="field"><label for="eventTitle">ইভেন্টের নাম</label><input id="eventTitle" name="title" maxlength="100" required placeholder="যেমন: শুক্রবারের আড্ডা" /></div>
+                <div class="field"><label for="eventStartsAt">কখন</label><input id="eventStartsAt" name="starts_at" type="datetime-local" required /></div>
+                <div class="field full"><label for="eventLocation">কোথায় (ঐচ্ছিক)</label><input id="eventLocation" name="location" maxlength="160" placeholder="স্থান বা অনলাইন লিংক" /></div>
+                <div class="field full"><label for="eventDescription">বিস্তারিত (ঐচ্ছিক)</label><textarea id="eventDescription" name="description" maxlength="1200" placeholder="কী পরিকল্পনা?"></textarea></div>
+                <div class="form-actions"><button class="button primary" type="submit">ইভেন্ট তৈরি করো</button></div>
+              </form>
+              <div id="eventList" class="event-list"><div class="panel empty-state"><span class="empty-illustration"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-calendar"></use></svg></span><p>ইভেন্ট লোড হচ্ছে…</p></div></div>
+            </section>
+
+            <section id="notificationsView" class="app-view" aria-label="নোটিফিকেশন" hidden>
+              <div class="section-head"><div><p class="eyebrow tiny-eyebrow">তোমার কার্যকলাপ</p><h2>তোমার খবর</h2></div><button id="markAllNotifications" class="button soft small" type="button">সব পড়া হয়েছে</button></div>
+              <div id="notificationsLock" class="panel chat-lock" hidden><div><span class="empty-illustration"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg></span><h3>লগইন করলে কার্যকলাপ দেখতে পাবে</h3><p>বার্তা, মন্তব্য, প্রতিক্রিয়া ও RSVP-এর খবর এখানে জমা হবে।</p><button class="button primary" type="button" data-action="open-login">লগইন করো</button></div></div>
+              <div id="notificationList" class="notification-list"><div class="panel empty-state"><span class="empty-illustration"><svg class="ui-icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg></span><p>নোটিফিকেশন লোড হচ্ছে…</p></div></div>
+            </section>
+          </section>
+
+          <aside class="right-column">
+            <section id="accountCard" class="panel account-card" aria-label="তোমার অ্যাকাউন্ট"></section>
+            <section id="adminPanel" class="panel admin-panel" hidden aria-label="অ্যাডমিনের সরঞ্জাম"></section>
+            <section class="panel guide-card">
+              <p class="eyebrow tiny-eyebrow">BONDHUGHOR</p>
+              <h3>বন্ধুদের ছোট্ট অনলাইন ঘর</h3>
+              <p>বিশ্বজনীন ফিড সবাই পড়তে পারে। অ্যাকাউন্ট খুললে অ্যাডমিন-নির্বাচিত ফিড দেখা যাবে; অনুমোদনের পর পোস্ট, চ্যাট, ইভেন্টসহ কমিউনিটির সুবিধা ব্যবহার করতে পারবে।</p>
+              <div class="guide-note"><span aria-hidden="true">🌿</span> সদস্যসংখ্যায় কোনো নির্দিষ্ট সীমা নেই</div>
+            </section>
+          </aside>
+        </div>
+      </main>
+      <footer class="footer"><span>BondhuGhor — নিজেদের মানুষ, নিজেদের আড্ডা।</span><span>ধীরে ধীরে, বন্ধুদের সঙ্গে।</span></footer>
+    </div>
+
+    <nav class="mobile-nav" aria-label="দ্রুত নেভিগেশন">
+      <button type="button" data-action="show-view" data-view="feed" class="active"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-home"></use></svg>আড্ডা</button>
+      <button type="button" data-action="show-view" data-view="chat"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-message"></use></svg>চ্যাট</button>
+      <button type="button" data-action="show-view" data-view="events"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-calendar"></use></svg>ইভেন্ট</button>
+      <button type="button" data-action="show-view" data-view="notifications"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-bell"></use></svg>খবর</button>
+    </nav>
+
+    <dialog id="authDialog" class="auth-dialog" aria-modal="true" aria-labelledby="authTitle" aria-describedby="authSubtitle">
+      <div class="dialog-heading"><div><p class="eyebrow tiny-eyebrow">BONDHUGHOR</p><h2 id="authTitle">লগইন করো</h2><p id="authSubtitle" class="dialog-subtitle">বন্ধুদের আড্ডায় ফিরে এসো।</p></div><button id="closeAuth" class="close-button" type="button" aria-label="বন্ধ করো">×</button></div>
+      <form id="authForm" novalidate>
+        <div id="nameField" class="field" hidden><label for="displayName">তোমার নাম</label><input id="displayName" type="text" maxlength="40" autocomplete="name" placeholder="যে নামে বন্ধুরা চেনে" /></div>
+        <div id="emailField" class="field"><label for="email">ইমেইল</label><input id="email" type="email" autocomplete="email" placeholder="name@example.com" /></div>
+        <div class="field"><label id="passwordLabel" for="password">পাসওয়ার্ড</label><input id="password" type="password" autocomplete="current-password" minlength="8" placeholder="কমপক্ষে ৮ অক্ষর" /></div>
+        <button id="authSubmit" class="button primary full-width" type="submit">লগইন</button>
+      </form>
+      <div class="dialog-links"><button id="toggleAuthMode" class="text-button" type="button">নতুন অ্যাকাউন্ট খোলো</button><button id="forgotPassword" class="text-button" type="button">পাসওয়ার্ড ভুলে গেছ?</button></div>
+      <p id="authMessage" class="auth-message" aria-live="polite"></p>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
